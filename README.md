@@ -11,15 +11,45 @@ trazo-site/
 ├── index.html          → Landing del Pack Invierno y Reyes (página principal)
 ├── styles.css          → Estilos compartidos por todas las landings
 ├── README.md           → Este archivo
-└── assets/
-    ├── trazo-logo.png
-    ├── cover.png       → Portada del producto
-    ├── inside.png      → Interior: diseño en 3 pasos + fila de práctica
-    ├── interior-1.png  → Interior: diseños de temporada
-    ├── interior-2.png  → Interior: diseños de Día de Reyes
-    ├── formats.png     → Formatos Carta + A4 / tamaño real
-    └── Muestra_Gratis_Carta.pdf  → Hoja de muestra gratuita (descarga directa)
+├── assets/
+│   ├── trazo-logo.png
+│   ├── cover.png       → Portada del producto
+│   ├── inside.png      → Interior: diseño en 3 pasos + fila de práctica
+│   ├── interior-1.png  → Interior: diseños de temporada
+│   ├── interior-2.png  → Interior: diseños de Día de Reyes
+│   ├── formats.png     → Formatos Carta + A4 / tamaño real
+│   └── Muestra_Gratis_Carta.pdf  → Hoja de muestra gratuita (descarga directa)
+├── ano-nuevo/
+│   ├── index.html      → Landing del Pack Año Nuevo
+│   └── assets/         → Portada e interiores del producto (cover, inside,
+│                         interior-1, interior-2, formats)
+├── san-valentin/
+│   ├── index.html      → Landing del Pack San Valentín
+│   └── assets/         → Portada e interiores del producto
+├── novias/
+│   ├── index.html      → Landing de Nail Art para Novias
+│   └── assets/         → Portada e interiores del producto
+└── combo/
+    ├── index.html      → Landing del Super Combo Trazo (los 6 cuadernos)
+    └── assets/         → Imágenes de Mano Alzada, el cuaderno principal
 ```
+
+Las landings de subcarpeta comparten `../styles.css`, el logotipo
+(`../assets/trazo-logo.png`) y la hoja de muestra gratuita
+(`../assets/Muestra_Gratis_Carta.pdf`); cada una usa su propia carpeta
+`assets/` para la portada y los interiores de su producto.
+
+## Páginas publicadas
+
+Base: `https://mederrachak-commits.github.io/trazo-nail-studio/`
+
+| Página | URL |
+|---|---|
+| Pack Invierno y Reyes | `https://mederrachak-commits.github.io/trazo-nail-studio/` |
+| Pack Año Nuevo | `https://mederrachak-commits.github.io/trazo-nail-studio/ano-nuevo/` |
+| Pack San Valentín | `https://mederrachak-commits.github.io/trazo-nail-studio/san-valentin/` |
+| Nail Art para Novias | `https://mederrachak-commits.github.io/trazo-nail-studio/novias/` |
+| Super Combo Trazo | `https://mederrachak-commits.github.io/trazo-nail-studio/combo/` |
 
 ## Cómo agregar la landing de otro producto
 
