@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mederrachak-commits.github.io/trazo-nail-studio/sitemap.xml
